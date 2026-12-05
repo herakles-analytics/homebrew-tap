@@ -1,9 +1,9 @@
 class Tokenmetry < Formula
   desc "Collect and attribute AI coding tool usage"
   homepage "https://tokenmetry.eu/"
-  url "https://github.com/herakles-analytics/tokenmetry/releases/download/tokenmetry-v0.2.0/tokenmetry-aarch64-apple-darwin.tar.gz"
-  version "0.2.0"
-  sha256 "a3be880eb3ead380d64bdc9c64b425ade1c4a9a2adfdfd2b0f60c03ac6fe0733"
+  url "https://github.com/herakles-analytics/tokenmetry/releases/download/tokenmetry-v0.2.1/tokenmetry-aarch64-apple-darwin.tar.gz"
+  version "0.2.1"
+  sha256 "e73ef392003318cae1282c569008f9bd1e77838762d6dd8d1e3ce0c36aa09df6"
   license "Apache-2.0"
 
   depends_on arch: :arm64

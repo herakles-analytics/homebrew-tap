@@ -11,6 +11,7 @@ If Homebrew prompts for trust, trust the formula you intend to install
 with `brew trust --formula herakles-analytics/tap/tokenmetry` or
 `brew trust --formula herakles-analytics/tap/tokenmetry-server`.
 
-The formulae pin SHA-256 digests from the signed
-[Tokenmetry release](https://github.com/herakles-analytics/tokenmetry/releases/tag/tokenmetry-v0.2.0).
+Each formula pins a download URL and its SHA-256 digest. For manual
+verification, use the signed checksums from the [release](https://github.com/herakles-analytics/tokenmetry/releases)
+linked in that formula. The client and server may come from different releases.
 The client is Apache-2.0. The self-hosted server is AGPL-3.0-only.
